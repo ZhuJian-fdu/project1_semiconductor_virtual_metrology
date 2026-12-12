@@ -1,0 +1,62 @@
+[
+  {
+    "experiment": "physics_base",
+    "stage_filter": null,
+    "status": "completed"
+  },
+  {
+    "experiment": "physics_added",
+    "stage_filter": null,
+    "status": "completed"
+  },
+  {
+    "experiment": "mlp_default",
+    "stage_filter": null,
+    "status": "completed"
+  },
+  {
+    "experiment": "mlp_small",
+    "stage_filter": null,
+    "status": "completed"
+  },
+  {
+    "experiment": "cnn_small",
+    "stage_filter": null,
+    "status": "completed"
+  },
+  {
+    "experiment": "chronological",
+    "stage_filter": null,
+    "status": "completed"
+  },
+  {
+    "experiment": "sequence_64",
+    "stage_filter": null,
+    "status": "completed"
+  },
+  {
+    "experiment": "sequence_128",
+    "stage_filter": null,
+    "status": "completed"
+  },
+  {
+    "experiment": "sequence_256",
+    "stage_filter": null,
+    "status": "completed"
+  },
+  {
+    "experiment": "joint_stage",
+    "stage_filter": null,
+    "status": "completed"
+  },
+  {
+    "experiment": "stage_0",
+    "stage_filter": "A",
+    "status": "completed"
+  },
+  {
+    "experiment": "stage_1",
+    "stage_filter": "B",
+    "status": "completed"
+  }
+]

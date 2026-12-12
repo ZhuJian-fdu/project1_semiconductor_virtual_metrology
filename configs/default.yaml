@@ -1,0 +1,43 @@
+raw_dir: data/raw
+processed_dir: data/processed
+output_dir: outputs
+sample_id_columns: [WAFER_ID, STAGE]
+group_column: WAFER_ID
+stage_column: STAGE
+machine_column: MACHINE_ID
+time_column: TIMESTAMP
+target_column: AVG_REMOVAL_RATE
+target_unit: published CSV scale
+feature_columns: auto
+exclude_columns: [FILE_ID, FILE_NUMBER]
+categorical_columns: [STAGE, MACHINE_ID, MACHINE_DATA, CHAMBER, DRESSING_WATER_STATUS]
+sensor_globs:
+  training: "**/CMP-training-[0-9]*.csv"
+  validation: "**/CMP-validation-[0-9]*.csv"
+  test: "**/CMP-test-[0-9]*.csv"
+label_globs:
+  training: "**/CMP-training-removalrate.csv"
+  validation: "**/CMP-validation-removalrate.csv"
+  test: "**/CMP-test-removalrate.csv"
+sequence_length: 128
+split_seed: 42
+holdout_fraction: 0.15
+seed: 42
+seeds: [42, 123, 2026]
+batch_size: 32
+epochs: 100
+learning_rate: 0.001
+weight_decay: 0.0001
+early_stopping_patience: 15
+device: auto
+threads: 2
+inference_batch_size: 32
+inference_repeats: 40
+mlp_widths: [128, 64, 32]
+cnn_widths: [32, 64, 64]
+lstm_hidden: 64
+dropout: 0.0
+physics_proxies:
+  pressure: PRESSURIZED_CHAMBER_PRESSURE
+  wafer_rotation: WAFER_ROTATION
+  pad_rotation: STAGE_ROTATION

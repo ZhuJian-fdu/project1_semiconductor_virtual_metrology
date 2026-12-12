@@ -1,0 +1,24 @@
+{
+  "python": "3.11.2",
+  "platform": "Linux-5.14.0-284.11.1.el9_2.x86_64-x86_64-with-glibc2.34",
+  "cpu": "Intel(R) Xeon(R) Platinum 8368 CPU @ 2.40GHz",
+  "logical_cpus": 152,
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.3.3",
+    "scipy": "1.17.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.7.1+cu128",
+    "xgboost": "3.2.0",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "PyYAML": "6.0.4",
+    "pytest": "9.2.0",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.32.0"
+  },
+  "cuda_build": "12.8",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 5090"
+}

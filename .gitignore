@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+outputs/checkpoints/
+outputs/onnx/
+references/papers/
+outputs/**/checkpoints/
+outputs/**/onnx/
+
+# Keep generated artifacts local unless selected for the public research report.
+/outputs/*
+/任务要求.md
+/复旦PPT模板.pptx
+/复旦科研周报_*.pptx

@@ -1,0 +1,4 @@
+official_split,records,wafers,samples,labeled,duplicates,invalid_timestamps,repeated_timestamps,multiple_machine_samples,continuous_channels,categorical_channels,machines
+test,156262,415,424,424,98,0,90,0,18,5,1.0
+training,672744,1699,1981,1981,1819,0,402,0,18,5,1.0
+validation,144148,416,424,424,434,0,64,0,18,5,1.0

@@ -1,0 +1,17 @@
+https://www.phmsociety.org/sites/phmsociety.org/files/2016%20PHM%20DATA%20CHALLENGE%20CMP%20DATA%20SET.zip: HTTP Error 404: Not Found
+https://www.dropbox.com/s/1ihr7wkmrj7nfyw/2016%20PHM%20DATA%20CHALLENGE%20CMP%20DATA%20SET.zip?dl=1: File is not a zip file
+https://www.phmsociety.org/sites/phmsociety.org/files/2016%20PHM%20DATA%20CHALLENGE%20CMP%20VALIDATION%20DATA%20SET.zip: HTTP Error 404: Not Found
+https://www.phmsociety.org/sites/phmsociety.org/files/PHM16TestValidationAnswers.zip: HTTP Error 404: Not Found
+https://codeload.github.com/akangel0307/PHM-Data-Challenge/zip/refs/heads/master: 558 recognized CSVs
+Saved phm2016_cfp: https://phmsociety.org/wp-content/uploads/2016/05/PHM16DataChallengeCFP.pdf
+Saved fusion_2022: https://www.mdpi.com/2076-3417/12/22/11478/pdf
+Saved physics_2024: https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=957637
+Saved sampling_2025: https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=958452
+Saved active_learning_2023: https://www.mdpi.com/1424-8220/23/9/4392/pdf
+Missing CSV patterns: none
+Verified all 558 imported CSV SHA-256 hashes against mirror commit 00d443e3f57379e3ad3d12c15a0738282b8210e5.
+active_learning_2023.pdf 1794340 bytes SHA-256 d5e57ec53055e84ac5a49f4df10a45dcdd31fdcbdd81ddb6dd2648d28e53b669
+fusion_2022.pdf 2260672 bytes SHA-256 d44e442e19e118f76dbbad7022776854cd01cc53afc246af55351fa19f10640d
+phm2016_cfp.pdf 175001 bytes SHA-256 9b7b6e89ad047d2e26aab9a06d15a530ce57f64298924b72e5941c61ab3e1314
+physics_2024.pdf 2042406 bytes SHA-256 783c51d6fec21c0a3714f8c9eef36a7ffc0964efb3cbcf3274c8efec1f7bd161
+sampling_2025.pdf 3161232 bytes SHA-256 9c24fa0edd79926aae0135bde081d7b1f15ef6f0c3a0d41727c63efb47c46ad1

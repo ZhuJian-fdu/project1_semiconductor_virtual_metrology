@@ -1,0 +1,5 @@
+,,mae,mae,mae,mse,mse,mse,rmse,rmse,rmse,r2,r2,r2,training_seconds,training_seconds,training_seconds,latency_ms,latency_ms,latency_ms,end_to_end_ms,end_to_end_ms,end_to_end_ms,throughput_per_s,throughput_per_s,throughput_per_s,model_bytes,model_bytes,model_bytes,parameters,parameters,parameters,macs,macs,macs
+,,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count,mean,std,count
+split,model,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+internal_test,ridge,65.72792889070759,,1,59979.56793545625,,1,244.9072639499618,,1,0.1071376847538501,,1,0.010278253816068172,,1,0.11821254156529903,,1,6.001632078550756,,1,254799.45508393116,,1,1605.0,,1,265.0,,1,,,0
+internal_test,xgboost,20.195792461666596,0.43847821770967277,3,64670.185990561644,50.581526901751246,3,254.30332163889764,0.09945339365096417,3,0.03731263864608958,0.0007529620631276142,3,1.597793656013285,0.019169972075460926,3,0.26507466100156307,0.005751305424797811,3,6.052597425878048,0.4737845612066538,3,83680.6090242659,1832.7306173508234,3,529518.6666666666,2265.409528834316,3,,,0,,,0
